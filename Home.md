@@ -1,5 +1,9 @@
 # A sintaxe básica do Markdown
 
+[Ir para a página extra](extra)
+
+[Listas](#listas) | [Imagens](#imagens) | [Código](#bloco-de-código)
+
 ## Parágrafos
 
 Acima está um cabeçalho de nivel 2.
